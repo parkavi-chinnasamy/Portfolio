@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Music Player</title>
+
+<style>
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#181a20;
+    font-family:Arial;
+}
+.player{
+    width:270px;
+    background:#22252d;
+    padding:20px;
+    border-radius:14px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+.album{
+    width:100%;
+    height:180px;
+    background:#2e313a;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+h3{
+    margin:6px 0;
+    color:#f1f1f1;
+    font-size:18px;
+}
+
+p{
+    color:#a0a4b8;
+    font-size:14px;
+}
+.progress{
+    width:100%;
+    height:6px;
+    background:#3a3d48;
+    border-radius:6px;
+    margin:16px 0;
+}
+
+.fill{
+    width:45%;
+    height:100%;
+    background:#9aa3ff;
+    border-radius:6px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:space-around;
+    margin-top:16px;
+}
+
+button{
+    border:none;
+    background:#2e313a;
+    color:#f1f1f1;
+    padding:9px 13px;
+    border-radius:50%;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+button:hover{
+    background:#9aa3ff;
+    color:#22252d;
+}
+
+.play{
+    background:#9aa3ff;
+    color:#22252d;
+}
+</style>
+</head>
+
+<body>
+
+<div class="player">
+
+    <div class="album"></div>
+
+    <h3>Midnight Calm</h3>
+    <p>Chill Artist</p>
+
+    <div class="progress">
+        <div class="fill"></div>
+    </div>
+
+    <div class="buttons">
+        <button>⏮</button>
+        <button class="play">▶</button>
+        <button>⏭</button>
+    </div>
+
+</div>
+
+</body>
+</html>
